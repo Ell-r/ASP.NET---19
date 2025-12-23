@@ -1,0 +1,10 @@
+.header{
+    background-color: rgb(172, 223, 217);
+    padding: 15px;
+    color: rgb(74, 103, 98);
+}
+
+.header a{
+    text-decoration: none;
+    color: rgb(74, 103, 98);
+}
